@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CubbyTab: Privacy policy / Datenschutzerklärung</title>
+<style>
+:root { color-scheme: light dark; font: 17px/1.6 system-ui, sans-serif; }
+body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; text-wrap: pretty; overflow-wrap: anywhere; }
+h1 { font-size: 1.7rem; line-height: 1.25; text-wrap: balance; }
+h2 { margin-top: 2rem; font-size: 1.15rem; }
+li { margin: .35rem 0; }
+a { color: light-dark(#0f666d, #63c3c9); }
+article { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid light-dark(#ccc, #555); }
+</style>
+<nav><a href="#en">English</a> · <a href="#de" lang="de">Deutsch</a></nav>
+<main id="en">
+<h1>CubbyTab: Privacy policy</h1>
+<p>Last updated: 26 December 2026<br>Contact: Marc Wittenbrink, <a href="mailto:cubby@wittenbrink.com">cubby@wittenbrink.com</a></p>
+<p>CubbyTab is a browser extension that replaces the new tab page with a board of widgets. It has no user accounts, no advertising and no analytics. The developer runs no server and receives none of your data.</p>
+<h2>What is stored on your device</h2>
+<p>Everything is stored in your browser profile and stays there:</p>
+<ul><li><strong>Layout and settings</strong> of the board, the title of widgets and your background image</li><li><strong>Contents of widgets:</strong> notes, parked tabs (title, address, group), addresses of your feeds and which entries you opened</li><li><strong>Place for the weather</strong>, if you choose one</li><li><strong>Medication data</strong>, if you use that widget: medications, intake times, stock and the intakes you ticked off in the last 90 days. This is health data. The widget asks for your consent before you can enter anything.</li></ul>
+<p>Contents of widgets, medication data and the place are encrypted with AES-GCM (256 bits). The key is kept in the same browser profile, so someone with full access to your user account could still get to the data. Layout, settings and the background image are not encrypted.</p>
+<p>Bookmarks remain in Chrome. CubbyTab shows them and changes them only when you do so. If you have turned on Chrome sync, Google syncs bookmarks according to its own privacy policy.</p>
+<h2>What is sent, and to whom</h2>
+<p>Requests are only made for functions you use. Like any website, the services see your IP address.</p>
+<ul><li><strong>Weather:</strong> Open-Meteo receives the text of your place search and, after you have chosen a place, its coordinates rounded to about one kilometre. See <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a></li><li><strong>Feeds:</strong> CubbyTab loads the feeds you add directly from their websites. No cookies are sent. Chrome asks you for access to each of these sites.</li><li><strong>Web search:</strong> Your search goes to the default search engine set in Chrome.</li></ul>
+<p>Your data is not sold, not passed on to others and not used for advertising. The use of information received from Google APIs and Chrome permissions complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+<h2>Access to tabs</h2>
+<p>The tab parking widget asks for access to your open tabs. It reads their titles, addresses and groups to show and store them. You can revoke this access in Chrome at any time.</p>
+<h2>Export</h2>
+<p>If you export the board, the file contains all contents in readable form, including medication data. Keep it in a safe place.</p>
+<h2>Deleting data</h2>
+<p>Removing a widget deletes its contents. Uninstalling the extension deletes everything it has stored. Exported files and bookmarks remain.</p>
+</main>
+<article id="de" lang="de">
+<h1>CubbyTab: Datenschutzerklärung</h1>
+<p>Stand: 26. Dezember 2026<br>Kontakt: Marc Wittenbrink, <a href="mailto:cubby@wittenbrink.com">cubby@wittenbrink.com</a></p>
+<p>CubbyTab ist eine Browser-Erweiterung, die die Seite „Neuer Tab“ durch ein Board mit Widgets ersetzt. Es gibt keine Benutzerkonten, keine Werbung und keine Statistik. Der Entwickler betreibt keinen Server und erhält keine deiner Daten.</p>
+<h2>Was auf deinem Gerät gespeichert wird</h2>
+<p>Alles liegt in deinem Browserprofil und bleibt dort:</p>
+<ul><li><strong>Layout und Einstellungen</strong> des Boards, die Titel der Widgets und dein Hintergrundbild</li><li><strong>Inhalte der Widgets:</strong> Notizen, geparkte Tabs (Titel, Adresse, Gruppe), Adressen deiner Feeds und welche Einträge du geöffnet hast</li><li><strong>Ort für das Wetter</strong>, falls du einen auswählst</li><li><strong>Medikamentendaten</strong>, falls du dieses Widget nutzt: Medikamente, Einnahmezeiten, Vorrat und abgehakte Einnahmen der letzten 90 Tage. Das sind Gesundheitsdaten. Das Widget bittet um deine Zustimmung, bevor du etwas eintragen kannst.</li></ul>
+<p>Inhalte der Widgets, Medikamentendaten und der Ort sind mit AES-GCM (256 Bit) verschlüsselt. Der Schlüssel liegt im selben Browserprofil. Wer vollen Zugriff auf dein Benutzerkonto hat, könnte die Daten also trotzdem lesen. Layout, Einstellungen und Hintergrundbild sind nicht verschlüsselt.</p>
+<p>Lesezeichen bleiben in Chrome. CubbyTab zeigt sie an und ändert sie nur, wenn du das tust. Hast du die Chrome-Synchronisierung eingeschaltet, überträgt Google die Lesezeichen nach seiner eigenen Datenschutzerklärung.</p>
+<h2>Was an wen übertragen wird</h2>
+<p>Anfragen gibt es nur für Funktionen, die du nutzt. Wie bei jeder Webseite sehen die Dienste dabei deine IP-Adresse.</p>
+<ul><li><strong>Wetter:</strong> Open-Meteo erhält den Text deiner Ortssuche und nach der Auswahl die auf etwa einen Kilometer gerundeten Koordinaten. Siehe <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a></li><li><strong>Feeds:</strong> CubbyTab lädt die Feeds, die du hinzufügst, direkt von deren Webseiten. Cookies werden nicht mitgeschickt. Chrome fragt dich für jede dieser Seiten nach dem Zugriff.</li><li><strong>Websuche:</strong> Deine Suche geht an die Standardsuchmaschine, die in Chrome eingestellt ist.</li></ul>
+<p>Deine Daten werden nicht verkauft, nicht an andere weitergegeben und nicht für Werbung verwendet. Die Verwendung von Informationen aus Google-APIs und Chrome-Berechtigungen entspricht der Richtlinie zu Nutzerdaten des Chrome Web Store einschließlich der Anforderungen zur eingeschränkten Verwendung.</p>
+<h2>Zugriff auf Tabs</h2>
+<p>Der Tab-Parkplatz fragt nach dem Zugriff auf deine offenen Tabs. Er liest deren Titel, Adressen und Gruppen, um sie anzuzeigen und zu speichern. Du kannst den Zugriff in Chrome jederzeit widerrufen.</p>
+<h2>Export</h2>
+<p>Exportierst du das Board, enthält die Datei alle Inhalte in lesbarer Form, auch Medikamentendaten. Bewahre sie an einem sicheren Ort auf.</p>
+<h2>Daten löschen</h2>
+<p>Entfernst du ein Widget, werden seine Inhalte gelöscht. Deinstallierst du die Erweiterung, wird alles gelöscht, was sie gespeichert hat. Exportierte Dateien und Lesezeichen bleiben erhalten.</p>
+</article>
+</html>
